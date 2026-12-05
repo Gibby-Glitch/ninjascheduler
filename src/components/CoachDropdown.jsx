@@ -12,9 +12,9 @@ export default function CoachDropdown({ value, onChange, options, hint, placehol
   );
 }
 
-// One or more coaches (ninja classes are usually 1, occasionally 2).
+// Up to 4 coaches per class. Names already picked in another row are hidden.
 // Value may contain "" placeholders; callers run cleanList() before saving.
-export function CoachListEditor({ value, onChange, options, hint, max = 3 }) {
+export function CoachListEditor({ value, onChange, options, hint, max = 4 }) {
   const list = value.length ? value : [""];
   const setAt = (i, v) => onChange(list.map((x, j) => (j === i ? v : x)));
   const removeAt = (i) => onChange(list.filter((_, j) => j !== i));
@@ -22,7 +22,7 @@ export function CoachListEditor({ value, onChange, options, hint, max = 3 }) {
     <div className="coach-list">
       {list.map((n, i) => (
         <div className="row" key={i}>
-          <CoachDropdown value={n} onChange={(v) => setAt(i, v)} options={options} hint={hint} />
+          <CoachDropdown value={n} onChange={(v) => setAt(i, v)} options={options.filter((o) => o === n || !list.includes(o))} hint={hint} />
           {list.length > 1 && <button type="button" className="btn ghost small" onClick={() => removeAt(i)}>✕</button>}
         </div>
       ))}

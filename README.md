@@ -46,7 +46,7 @@ npm run dev
 
 **Admin**
 - **Day Board:** Mon–Sun strip for any week, a date picker, and Today and Print buttons. Click a class to sub or cancel it **just for this date**, or to **update the template**. The coach picker labels each coach as *available*, *outside availability*, *teaching another class*, or *out*. Classes turn red when the assigned coach is out or the class has no coach.
-- **Classes:** add, edit, copy or delete template classes (day, time, belt, age band, station, 1–3 coaches, optional first and last date).
+- **Classes:** add, edit, copy or delete template classes (day, time, level, age band, station, 1–4 coaches, optional first and last date).
 - **Coaches:** roster with phone, email, color and departure date, plus each coach's submitted availability.
 - **Coverage:** open shifts for the next 14 days, day-off requests (approve, deny, mark covered, admin note), coverage reports (**Approve** swaps the sub onto the classes automatically), and multi-day absences.
 - **Print:** a week-at-a-glance grid (7 columns, landscape) or one page per coach with their hours. Subs and cancellations are applied, and you can switch team/labor codes on or off.

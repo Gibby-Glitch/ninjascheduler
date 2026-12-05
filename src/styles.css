@@ -211,6 +211,8 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
 .tl-slot .cc-time, .tl-slot .cc-name { flex-basis: auto; font-size: .98rem; }
 .tl-slot .cc-meta { flex-basis: auto; flex: 1 1 auto; align-self: center; }
 .tl-slot .cc-coaches { flex-basis: auto; }
+.tl-slot .cc-flag { flex-basis: auto; }
+.tl-slot .cc-flag + .cc-flag::before { content: "· "; color: var(--muted); }
 .board-list { display: none; }
 
 /* month calendar */
